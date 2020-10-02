@@ -18,8 +18,20 @@ The configuration front-end will produce JSON output characterizing the configur
 
 ## Phase 2: TL-Verilog
  
-JSON CPU configuration will be translated to a main TL-Verilog file that produces a WARP-V core with the given configuration. This translation will be performed by a microservice that receives a GET request with a JSON configuration parameter and returns the TL-Verilog code. With this, the output of the front-end can be updated to also produce a URL that will load the configured CPU in Makerchip.
+JSON CPU configuration will be translated to a main TL-Verilog file that produces a WARP-V core with the given configuration. This translation will be performed by a microservice that receives a GET or POST request with a JSON configuration parameter and returns the TL-Verilog code. With this, the output of the front-end can be updated to also produce a URL that will load the configured CPU in Makerchip.
 
 ## Phase 3: Assembly Code
 
-The pre-existing WARP-V example app in 1st CLaaS provides a front-end capable of assem...
+The pre-existing WARP-V example app in 1st CLaaS provides a front-end capable of assembling assembly code via the built-in WARP-V assembler by calling SandPiper SaaS with TL-V code that references a WARP-V include file. This binary code can then be delivered to a WARP-V microservice.
+
+This assembler front-end should be incorporated into the configuration front-end, where the assembly code becomes part of the configuration, to generate a CPU with a hard-coded program. (The WARP-V assembler is only available for RISC-V configurations, today.)
+
+The pre-existing flow should also be supported, where the code is assembled and then loaded into the CPU's instruction memory via the 1st CLaaS WebSocket.
+
+## Phase 4: Versioning WARP-V
+
+The WARP-V codebase on which the 1st CLaaS build operates and the WARP-V used by the front-end configuration and assembler should be the same.
+
+## Phase 5: Deployment via Front-End
+
+...
