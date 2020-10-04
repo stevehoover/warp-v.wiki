@@ -10,7 +10,7 @@ WARP-V is configurable via parameters in the code. These parameters take the for
 m4_default(['M4_BRANCH_PRED'], ['fallthrough'])
 ```
 
-Other configuration includes pipeline staging, and support for M, F, and B extensions, as well as parameters for many-core.
+Other configurations include pipeline staging, and support for M, F, and B extensions, as well as parameters for many-core.
 
 These parameters will evolve over time, so it is important that the configuration front-end be easy to extend for someone who is not proficient with web technologies. There may be an opportunity to leverage an existing open-source settings panel with a well-documented API for defining parameters. Perhaps a JSON parameter spec should be used as input.
 
@@ -34,4 +34,8 @@ The WARP-V codebase on which the 1st CLaaS build operates and the WARP-V used by
 
 ## Phase 5: Deployment via Front-End
 
-...
+Let's hold off on this. If we can load in Makerchip, we should focus on general deployment via Makerchip. We could, however, provide clear instructions and automation for bundling the CPU as a 1st CLaaS app.
+
+## Phase 6: Marketing
+
+Provide a great landing page and make noise on social media.
