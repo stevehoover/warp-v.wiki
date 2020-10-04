@@ -12,9 +12,18 @@ m4_default(['M4_BRANCH_PRED'], ['fallthrough'])
 
 Other configurations include pipeline staging, and support for M, F, and B extensions, as well as parameters for many-core.
 
-These parameters will evolve over time, so it is important that the configuration front-end be easy to extend for someone who is not proficient with web technologies. There may be an opportunity to leverage an existing open-source settings panel with a well-documented API for defining parameters. Perhaps a JSON parameter spec should be used as input.
+These parameters will evolve over time, so it is important that the configuration front-end be easy to extend for someone who is not proficient with web technologies. There may be an opportunity to leverage an existing open-source settings panel with a well-documented API for defining parameters, though we'll want the GUI for some parameters to be custom. Perhaps a JSON parameter spec should be used as input.
 
 The configuration front-end will produce JSON output characterizing the configuration.
+
+### Configuration JSON
+
+Here is a sketch of some example JSON describing a CPU configuration:
+
+```
+{ "": ...
+}
+```
 
 ## Phase 2: TL-Verilog
  
@@ -39,3 +48,11 @@ Let's hold off on this. If we can load in Makerchip, we should focus on general 
 ## Phase 6: Marketing
 
 Provide a great landing page and make noise on social media.
+
+## Phase 7: Better GUI
+
+For pipeline staging we could provide a GUI like:
+
+![Pipeline Diagram](https://drive.google.com/file/d/1iuKyrvTMSQGl-dYlskFH2Xl_qeYZJiQ8/view?usp=sharing)
+
+We could also consider using these parameters in a simplified mock-up CPU to using SandPiper SaaS to generate logic diagrams from configured code.
