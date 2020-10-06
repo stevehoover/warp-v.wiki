@@ -137,3 +137,8 @@ For pipeline staging we could provide a GUI like:
 [Pipeline Diagram](https://drive.google.com/file/d/1iuKyrvTMSQGl-dYlskFH2Xl_qeYZJiQ8/view?usp=sharing)
 
 We could also consider using these parameters in a simplified mock-up CPU to using SandPiper SaaS to generate logic diagrams from configured code.
+
+## Related Projects
+
+[SiFive Core Designer](https://scs.sifive.com/core-designer/)
+[MyProcessor](http://myprocessor.eu/)
