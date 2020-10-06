@@ -140,5 +140,5 @@ We could also consider using these parameters in a simplified mock-up CPU to usi
 
 ## Related Projects
 
-[SiFive Core Designer](https://scs.sifive.com/core-designer/)
-[MyProcessor](http://myprocessor.eu/)
+  - [SiFive Core Designer](https://scs.sifive.com/core-designer/)
+  - [MyProcessor](http://myprocessor.eu/)
