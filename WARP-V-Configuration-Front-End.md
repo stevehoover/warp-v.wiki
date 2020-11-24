@@ -143,4 +143,4 @@ We could also consider using these parameters in a simplified mock-up CPU to usi
   - [SiFive Core Designer](https://scs.sifive.com/core-designer/)
   - [MyProcessor](http://myprocessor.eu/)
   - [codasip Studio](https://codasip.com/codasip-studio/)
-  - [Synopsis](https://www.synopsys.com/dw/ipdir.php?ds=asip-designer)
+  - [Synopsis ASIP Designer](https://www.synopsys.com/dw/ipdir.php?ds=asip-designer)
